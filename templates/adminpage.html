@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welcome to Admin Panel</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      background: black;
+      color: #00ffe7;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 60px;
+      margin: 0;
+      z-index: 2;
+      animation: pulse 2s infinite;
+      text-align: center;
+    }
+
+    p {
+      font-size: 20px;
+      margin-top: 10px;
+      z-index: 2;
+      text-align: center;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.7; }
+    }
+
+    /* Stars */
+    .star {
+      position: absolute;
+      font-size: 18px;
+      opacity: 0.8;
+      animation: twinkle 5s infinite alternate;
+      filter: drop-shadow(0 0 5px currentColor);
+    }
+
+    @keyframes twinkle {
+      0% { opacity: 0.5; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.2); }
+      100% { opacity: 0.5; transform: scale(1); }
+    }
+
+    /* Color classes */
+    .yellow { color: yellow; }
+    .blue { color: #00d9ff; }
+    .green { color: #00ff85; }
+    .pink { color: #ff00d4; }
+    .orange { color: orange; }
+    .red { color: red; }
+
+  </style>
+</head>
+
+<body>
+
+  <!-- Stars -->
+  <div class="star yellow" style="top: 5%; left: 20%;">✦</div>
+  <div class="star blue" style="top: 10%; left: 70%;">✦</div>
+  <div class="star green" style="top: 20%; left: 40%;">✦</div>
+  <div class="star pink" style="top: 30%; left: 80%;">✦</div>
+  <div class="star yellow" style="top: 40%; left: 10%;">✦</div>
+  <div class="star orange" style="top: 60%; left: 50%;">✦</div>
+  <div class="star blue" style="top: 70%; left: 30%;">✦</div>
+  <div class="star green" style="top: 80%; left: 90%;">✦</div>
+  <div class="star red" style="top: 90%; left: 5%;">✦</div>
+  <div class="star pink" style="top: 15%; left: 90%;">✦</div>
+  <div class="star yellow" style="top: 85%; left: 70%;">✦</div>
+  <div class="star blue" style="top: 50%; left: 80%;">✦</div>
+  <div class="star green" style="top: 25%; left: 15%;">✦</div>
+
+  <!-- Text -->
+  <h1>Welcome to Bestglobeshop Backend</h1>
+  <p>Enjoy managing the Backend site!</p>
+
+</body>
+</html>

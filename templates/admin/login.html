@@ -1,0 +1,114 @@
+{% extends "admin/login.html" %}
+{% load static %}
+
+{% block extrastyle %}
+<style>
+    body.login {
+        background: url("{% static 'img/admin.jpg' %}") no-repeat center center fixed;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        color: white;
+    }
+
+    #container {
+        width: 100%;
+    }
+
+    #content {
+        width: 100%;
+        max-width: 400px;
+        background-color: rgba(0, 0, 0, 0.9);
+        padding: 23px;
+        border-radius: 10px;
+        box-shadow: 0 0 20px rgba(255, 0, 0, 0.6);
+        margin: auto;
+        margin-top: 196px;
+    }
+
+    .login .submit-row input {
+        background-color: #ff0000;
+        border: none;
+        color: white;
+        font-weight: bold;
+        padding: 12px 0;
+        width: 100%;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+    .login .submit-row input:hover {
+        background-color: green;
+    }
+
+    .login h1 {
+        display: none; /* hides default title */
+    }
+
+    #content h1 {
+        text-align: center;
+        color: #f1c40f;
+        font-size: 24px;
+        margin-bottom: 20px;
+        background-color: rgba(0, 0, 0, 0.5);
+        padding: 10px;
+        border-radius: 5px;
+    }
+
+    input[type="text"], input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 2px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        box-sizing: border-box;
+        background-color: black;
+        color: white;
+    }
+
+    .form-row {
+        margin-bottom: 15px;
+    }
+
+    /* Override top navbar */
+    #header {
+        background-color: #8B0000 !important; /* deep red */
+        border-bottom: none;
+        height: 50px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 20px;
+    }
+
+    #branding h1 {
+        font-size: 20px;
+        font-weight: bold;
+        color: #f1c40f;
+        margin: 0;
+    }
+
+    #user-tools {
+        margin-right: 10px;
+    }
+
+    /* Optional: Hide superuser icon if needed */
+    #user-tools img {
+        display: none;
+    }
+
+    /* 🔥 Hides the moon (theme toggle) icon */
+    #toggle-theme {
+        display: none !important;
+    }
+
+</style>
+{% endblock %}
+
+{% block content_title %}
+<h1>BESTGLOBESHOP ADMIN PORTAL</h1>
+{% endblock %}
